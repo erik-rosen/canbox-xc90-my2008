@@ -33,21 +33,28 @@ SOFTWARE.
 2. The write-up: CC BY 4.0
 --------------------------
 
-Applies to fyt-canbus-protocols.md.
+Applies to fyt-canbus-protocols.md, this folder's README.md and the zip's README.txt.
 
 Copyright (c) 2026 Erik Rosén. Licensed under the Creative Commons Attribution
 4.0 International licence: https://creativecommons.org/licenses/by/4.0/
 Credit "Erik Rosén, FYT canbus protocol atlas" with a link to
 https://github.com/erik-rosen/canbox-xc90-my2008/tree/main/fyt-canbus-atlas
 
-3. The profile and signal data: no licence granted
---------------------------------------------------
+3. The profile and signal data: free to use, FYT's names excluded
+-----------------------------------------------------------------
 
 fyt-canbus-profiles.csv, fyt-canbus-spec.json and the data embedded in the
 zip's page record how FYT's head-unit software decodes canbox frames, for
-interoperability. Profile names, class names and code names come from FYT's
-canbus.db and apps; they are FYT's material, and no rights to them are granted
-here. Use the data as a reference, at your own risk. A credit and a link as
-above are appreciated.
+interoperability.
+
+To the extent I hold any rights in this compilation (the mapping of profiles to
+decoders and parsers, the ranking, the categories and the decoded byte
+expressions), you may use it freely, including in commercial software. A
+credit and a link as above are appreciated.
+
+This does not cover FYT's own names and identifiers (profile names from
+canbus.db, class names, code names), which aren't mine to license; whether you
+may use those is between you and FYT. The data comes with no warranty: use it
+at your own risk.
 
 The APKs and FYT's decompiled sources are not in this repository.

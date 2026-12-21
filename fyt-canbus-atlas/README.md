@@ -21,9 +21,9 @@ the 0x41/0x11-12 side channel (see `../XC90-MY2008-SETUP.md`).
 
 Not in the repo, by design: the APKs and the decompiled FYT sources (vendor code).
 
-**Licence** ([LICENSE](LICENSE), this folder only): the scripts and the page are MIT, the write-up is
-CC BY 4.0. The CSV and JSON record FYT's own profile, class and code names, so no licence is granted
-for them: use them as a reference.
+**Licence** ([LICENSE](LICENSE), this folder only; also inside the zip): the scripts and the page are
+MIT, the write-up and this README are CC BY 4.0. The mapping in the CSV and JSON is free to use as far
+as it is mine; FYT's own profile, class and code names in it are not mine to license.
 
 ## Rerun on another FYT build
 
